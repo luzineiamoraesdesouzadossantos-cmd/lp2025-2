@@ -33,14 +33,14 @@ def exemploEnquanto():
 #pessoas.O programa deve imprimir o nome da pessoa se ela for do sexo masculino
 #e tiver mais de 21 anos.
 def q4():
-    MAXIMO = 20
-    para pessoa em faixa(MAXIMO):
-        Nome = entrada('Nome')
-    
-        nome = 
-        idade = 
+    MAX = 20
+    for pessoa in range(MAX):
+        nome = input('Nome: ')
+        idade = int(input('Idade: '))
+        sexo = input('Sexo(M/F): ')
         if sexo.upper() == 'M' and idade >= 21:
             print(nome)
+
 
 #5. Sabendo-se que a unidade lógica e aritmética calcula o produto através de somas
 #sucessivas, crie um programa que calcule o produto de dois números inteiros
@@ -95,6 +95,17 @@ def q5():
 #11. Construa um programa que leia vários números e informe quantos números
 #entre 100 e 200 foram digitados. Quando o valor 0 (zero) for lido, o algoritmo
 #deverá cessar sua execução.
+def q11():
+    contador = 0   # qtidade de números entre 100 e 200
+    while True:    # laço infinito
+        numero = int(input("Digite um número: "))
+        contador += 1 if numero >= 100 and 200 else 0
+        if numero == 0:
+            break
+    print(f'\nQtidade de números entre 100 e 200: {contador}')
+    
+
+
 
 #12. Dado um país A, com 5 milhões de habitantes e uma taxa de natalidade de 3% ao
 #ano, e um país B com 7 milhões de habitantes e uma taxa de natalidade de 2% ao
